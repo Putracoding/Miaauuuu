@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+  
+  --color-warm-bg: #FDFBF7;
+  --color-warm-p: #5A5A40;
+  --color-warm-a: #8B4513;
+  --color-warm-muted: #E4E3E0;
+}
+
+@layer base {
+  body {
+    @apply bg-warm-bg text-warm-p font-sans;
+  }
+}
+
+.markdown-body {
+  @apply font-serif leading-relaxed;
+}
